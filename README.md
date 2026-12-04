@@ -85,8 +85,8 @@ The MCP server exposes tools to the client, while the GitHub API module handles 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/varsha-1201/github-mcp-server.git
-cd github-mcp-server
+git clone https://github.com/varsha-1201/Github_MCP_Server.git
+cd Github_MCP_Server
 ```
 
 ### 2. Install dependencies
