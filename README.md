@@ -1,5 +1,6 @@
 
 # GitHub MCP Server
+[![M8ven Score](https://m8ven.ai/badge/mcp/varsha-1201/github_mcp_server)](https://m8ven.ai/mcp/varsha-1201/github_mcp_server?s=readme)
 
 A Python-based Model Context Protocol (MCP) server that connects AI applications to the GitHub REST API through dedicated tools.
 
